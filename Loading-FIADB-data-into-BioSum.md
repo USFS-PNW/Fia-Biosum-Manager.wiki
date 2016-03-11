@@ -1,4 +1,5 @@
 * UI and code contained in uc_plot_input.cs
+* Note: code contains branching for IDB plots which are no longer used; Only using where rdoFIADB.Checked==true
 * btnFilterNext_Click does some preliminary loading
     * Note: there is a separate path for text files; ignoring for now
     * LoadMDBFiadbPopEvalTable initial load of population data so that you can filter
@@ -7,4 +8,8 @@
     * LoadMDBFiadbPopFiles wraps around mdbFiadbInputPopTables; business logic in mdbFiadbInputPopTables, wrapper function
       contains threading code
 * btnFilterByStateFinish_Click finishes load for filter by state and county
-    *
+    * BuildFilterByStateCountyString builds m_strStateCountySQL string
+    * LoadMDBPlotCondTreeData_Start wraps around LoadMDBPlotCondTreeData_Process; logic in LoadMDBPlotCondTreeData_
+    * When LoadMDBPlotCondTreeData_Process completes a summary message box pops reporting the number of records added
+* Note: there are other functions that call LoadMDBPlotCondTreeData_Start so the aforementioned path is not the only path
+  to load data from this form. The majority of the logic to load is in LoadMDBPlotCondTreeData
