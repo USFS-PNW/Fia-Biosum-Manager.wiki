@@ -9,7 +9,7 @@
       contains threading code
 * btnFilterByStateFinish_Click finishes load for filter by state and county
     * BuildFilterByStateCountyString builds m_strStateCountySQL string
-    * LoadMDBPlotCondTreeData_Start wraps around LoadMDBPlotCondTreeData_Process; logic in LoadMDBPlotCondTreeData_
+    * LoadMDBPlotCondTreeData_Start wraps around LoadMDBPlotCondTreeData_Process; logic in LoadMDBPlotCondTreeData_Process
     * When LoadMDBPlotCondTreeData_Process completes a summary message box pops reporting the number of records added
 * Note: there are other functions that call LoadMDBPlotCondTreeData_Start so the aforementioned path is not the only path
   to load data from this form. The majority of the logic to load is in LoadMDBPlotCondTreeData
