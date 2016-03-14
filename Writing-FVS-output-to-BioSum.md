@@ -18,7 +18,9 @@ Appending FVS output data
     * RunAppend_CreatePREPOSTDbFileAndTableLinks
     * RunAppend_UpdatePrePostTable
     * RunAppend_UpdateFVSTreeTable
-    * If successful
-        Set clean up flag ("UPDATE FVS_CASES SET BIOSUM_Append_YN='Y'"
-      Else
-        RunAppend_DeleteVariantRxPackageFromPrePostTables
+    * If successful  
+        Set clean up flag ("UPDATE FVS_CASES SET BIOSUM_Append_YN='Y'"  
+      Else  
+        RunAppend_DeleteVariantRxPackageFromPrePostTables  
+    * RunAppend_CloseDbConnections  
+    * Compact and repair databases  
