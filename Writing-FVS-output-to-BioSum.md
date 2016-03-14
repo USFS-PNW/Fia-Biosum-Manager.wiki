@@ -6,3 +6,10 @@ Three prerequisites to writing output:
 1. Translate FVS Alpha Code to FIA Numeric Code (no user input)  
 1. Pre-processing Audit Check (no user input)
 
+Appending FVS output data  
+* Note: this process has debug logging configured; Looking at a successful log may be a good way of stepping through the process  
+* RunAppend_Start puts up progress indicator; Wraps around RunAppend_Main  
+* RunAppend_Main
+  * RxTools.LoadFVSOutputPrePostRxCycleSeqNum (in uc_rx_list.cs)  
+  * RxTools.CreateFVSOutputTableLinks
+  * CreatePotFireTables
