@@ -24,3 +24,4 @@ Appending FVS output data
         RunAppend_DeleteVariantRxPackageFromPrePostTables  
     * RunAppend_CloseDbConnections  
     * Compact and repair databases  
+* FVSRecordsFinished
