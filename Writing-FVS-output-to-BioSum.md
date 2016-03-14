@@ -11,7 +11,7 @@ Appending FVS output data
 * RunAppend_Start puts up progress indicator; Wraps around RunAppend_Main  
 * RunAppend_Main
   * For each row in FVS out data window
-    * RxTools.LoadFVSOutputPrePostRxCycleSeqNum (in uc_rx_list.cs)  
+    * RxTools.LoadFVSOutputPrePostRxCycleSeqNum (RxTools in uc_rx_list.cs)  
     * RxTools.CreateFVSOutputTableLinks
     * CreatePotFireTables
     * CreatePrePostSeqNumMatrixTables
