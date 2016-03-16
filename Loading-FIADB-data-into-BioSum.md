@@ -18,5 +18,7 @@
 # FVS MODULE
 * Create FVS Input (uc_fvs_input.cs)
 * btnExecuteAction_Click (if FVS INPUT TEXT FILES selected)   
-  * AppendRecords 
-    * passes FVS input directory ($projectDir\fvs\data\save) , variant to Start function (fvs_input.cs)
+  * AppendRecords
+    * Create fvs_input object passing in project directory and progress indicator  
+    * For each checked line in FVS Input UI table (FVS variant)   
+      * Pass Data Directory and variant to Start function (fvs_input.cs)
