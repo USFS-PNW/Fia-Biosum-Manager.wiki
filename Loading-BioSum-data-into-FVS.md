@@ -13,7 +13,7 @@ FVS MODULE
             * getSiteIndex consumes data from this query:
               "SELECT p.biosum_plot_id, c.biosum_cond_id, p.statecd ," + 
 	      "p.countycd, p.plot, p.fvs_variant, p.measyear," + 
-	      "c.adforcd,p.elev,c.condid, c.habtypcd1," + 
+	      "c.adforcd,p.elev,c.condid, c.habtypcd1," +
 	      "c.stdage,c.slope,c.aspect,c.ground_land_class_pnw," + 
 	      "c.sisp,p.lat,p.lon,p.idb_plot_id,c.adforcd,c.habtypcd1, " +
 	      "p.elev,c.landclcd,c.ba_ft2_ac FROM " + this.m_strCondTable + " c," + 
