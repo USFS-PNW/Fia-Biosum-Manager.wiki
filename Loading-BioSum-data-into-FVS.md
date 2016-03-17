@@ -10,7 +10,7 @@ FVS MODULE
             tree species table, FVS tree species table
           * Write variety of fields to the SLF file
           * site_index  
-            * getSiteIndex pass in result from this query:
+            * getSiteIndex consumes data from this query:
               "SELECT p.biosum_plot_id, c.biosum_cond_id, p.statecd ," + 
 	      "p.countycd, p.plot, p.fvs_variant, p.measyear," + 
 	      "c.adforcd,p.elev,c.condid, c.habtypcd1," + 
