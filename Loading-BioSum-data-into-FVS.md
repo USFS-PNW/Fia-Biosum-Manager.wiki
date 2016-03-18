@@ -24,7 +24,7 @@ FVS MODULE
 	       int[] intSICount;
 	       double[] dblSISum;
 	       double[] dblSIAvg;
-            * Get all the site index trees that are applied to the current plot+condition  
+            * Get all the site index trees that are exist in the current plot+condition  
             * LoadSiteIndexValues (this is where all the equations are)
         * CreateFVS  
           * load up the spcd conversion table into an array (SELECT spcd, fvs_input_spcd, fvs_species from 
