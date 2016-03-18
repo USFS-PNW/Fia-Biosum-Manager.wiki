@@ -29,7 +29,9 @@ FVS MODULE
               * intCurAgeDia  
               * intCurHtFt  
               * intCondId  
-            * LoadSiteIndexValues (this is where all the equations are) returns SIFVSSpecies and site index
+            * If intCurAgeDia bypass calculating site index  
+            * LoadSiteIndexValues (this is where all the equations are) returns SIFVSSpecies and site index  
+            * Get the most frequently occurring site index species
         * CreateFVS  
           * load up the spcd conversion table into an array (SELECT spcd, fvs_input_spcd, fvs_species from 
             TREE SPECIES table)  
