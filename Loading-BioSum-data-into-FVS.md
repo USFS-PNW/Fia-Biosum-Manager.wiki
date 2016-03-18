@@ -6,8 +6,7 @@ FVS MODULE
     * For each checked line in FVS Input UI table (FVS variant)   
       * Pass Data Directory and variant to Start function (fvs_input.cs)  
         * CreateSLF (Site Index) 
-          * Initialize site_index object with these fields: condition table, plot table, tree table, site tree table,  
-            tree species table, FVS tree species table
+          * Initialize site_index object with these fields: condition table, plot table, tree table, site tree table, tree species table, FVS tree species table
           * Write variety of fields to the SLF file
           * site_index  
             * getSiteIndex consumes data from this query:
