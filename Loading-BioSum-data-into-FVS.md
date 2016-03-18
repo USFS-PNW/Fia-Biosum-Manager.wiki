@@ -30,8 +30,9 @@ FVS MODULE
               * intCurHtFt  
               * intCondId  
             * If intCurAgeDia bypass calculating site index  
-            * LoadSiteIndexValues (this is where all the equations are) returns SIFVSSpecies and site index  
-            * Get the most frequently occurring site index species
+            * LoadSiteIndexValues (this is where all the equations are) updates SIFVSSpecies and site index for all site index trees  
+            * Loop through each species and determine the most frequently occurring site index species
+            * Record the average site index for the most frequently occurring species in the .SLF file
         * CreateFVS  
           * load up the spcd conversion table into an array (SELECT spcd, fvs_input_spcd, fvs_species from 
             TREE SPECIES table)  
