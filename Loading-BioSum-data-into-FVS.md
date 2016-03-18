@@ -18,7 +18,14 @@ FVS MODULE
 	      "p.elev,c.landclcd,c.ba_ft2_ac FROM " + this.m_strCondTable + " c," + 
 	       this.m_strPlotTable + " p " + 
 	      "WHERE p.biosum_plot_id = c.biosum_plot_id AND " + 
-	      "ucase(trim(p.fvs_variant)) = '" + this.m_strVariant.Trim().ToUpper() + "';";
+	      "ucase(trim(p.fvs_variant)) = '" + this.m_strVariant.Trim().ToUpper() + "';";  
+            * These arrays contain the values of all the site index trees on the plot
+	       int[] intSIFVSSpecies;
+	       int[] intSICount;
+	       double[] dblSISum;
+	       double[] dblSIAvg;
+            * Get all the site index trees that are applied to the current plot+condition  
+            * LoadSiteIndexValues (this is where all the equations are)
         * CreateFVS  
           * load up the spcd conversion table into an array (SELECT spcd, fvs_input_spcd, fvs_species from 
             TREE SPECIES table)  
