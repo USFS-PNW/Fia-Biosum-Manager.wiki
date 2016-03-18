@@ -29,7 +29,6 @@ FVS MODULE
               * intCurAgeDia 
 	      * intCurHtFt 
 	      * intCondId
-  
             * LoadSiteIndexValues (this is where all the equations are)
         * CreateFVS  
           * load up the spcd conversion table into an array (SELECT spcd, fvs_input_spcd, fvs_species from 
