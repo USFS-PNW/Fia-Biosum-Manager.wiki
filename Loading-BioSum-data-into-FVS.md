@@ -19,6 +19,7 @@ FVS MODULE
 	       this.m_strPlotTable + " p " + 
 	      "WHERE p.biosum_plot_id = c.biosum_plot_id AND " + 
 	      "ucase(trim(p.fvs_variant)) = '" + this.m_strVariant.Trim().ToUpper() + "';";  
+            * If statecd not in (OR, WA, CA) processing stops. Return default values: "@" "@"  
             * These arrays contain the values of all the site index trees on the plot
 	       int[] intSIFVSSpecies;
 	       int[] intSICount;
