@@ -21,10 +21,10 @@ FVS MODULE
 	      "ucase(trim(p.fvs_variant)) = '" + this.m_strVariant.Trim().ToUpper() + "';";  
             * If statecd not in (OR, WA, CA) processing stops. Return default values: "@" "@"  
             * These arrays contain the values of all the site index trees on the plot
-	       int[] intSIFVSSpecies;
-	       int[] intSICount;
-	       double[] dblSISum;
-	       double[] dblSIAvg;
+	       int[] intSIFVSSpecies  
+	       int[] intSICount  
+	       double[] dblSISum  
+	       double[] dblSIAvg  
             * Get all the site index trees that are exist in the current plot+condition; Extract these fields:  
               * CurFIASpecies  
               * intCurAgeDia  
