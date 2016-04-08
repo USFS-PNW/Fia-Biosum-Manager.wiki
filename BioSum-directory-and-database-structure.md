@@ -4,11 +4,13 @@ BioSum maintains data in the following six directories (the frcs directory is no
     * cond, plot, and tree
     * tree_species_groups
     * tree_diameter_groups (user-specified classes)
+    * tree_regional_biomass
   * ref_master.mdb
     * tree_species (crosswalks FIA to FVS species by variant)
   * fvsmaster.mdb
     * rx...(user-specified prescriptions and rxpackages)
     * fvs_output_prepost_seqnum... (pre-post sequence numbers for each cycle)
+  * project.gdb\datasource (lists names and locations of project tables)
 * gis
   * db/gis_travel_times.mdb
     * travel_time
@@ -29,7 +31,7 @@ BioSum maintains data in the following six directories (the frcs directory is no
     * scenario_results.mdb
       * harvest_costs (per acre costs summarized by stand, package, rx, and rxcycle)
       * tree_vol_val_by_species_diam_groups
-  * db/scenario_processor_rule_definitions.mdb (rules used by processor)
+  * db/scenario_processor_rule_definitions.mdb (rules used by processor, configuration data copied from db\master.mdb)
 * core
   * $scenario/db
     * scenario_results.mdb
