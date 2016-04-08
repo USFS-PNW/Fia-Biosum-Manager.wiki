@@ -1,4 +1,4 @@
-BioSum maintains data in the following five directories (the frcs directory is no longer used):
+BioSum maintains data in the following six directories (the frcs directory is no longer used):
 * db
   * master.mdb contains data imported from FIADB
     * cond, plot, and tree
@@ -10,6 +10,9 @@ BioSum maintains data in the following five directories (the frcs directory is n
     * rx...(user-specified prescriptions and rxpackages)
     * fvs_output_prepost_seqnum... (pre-post sequence numbers for each cycle)
 * gis
+  * db/gis_travel_times.mdb
+    * travel_time
+    * PSites
 * fvs
   * data/<variant>/FVSOUT_....mdb (fvs input and output files are written here)
   * data/<variant>/BiosumCalc/<variant>_<rx>TREE_CUTLIST.mdb
@@ -19,11 +22,14 @@ BioSum maintains data in the following five directories (the frcs directory is n
     * PREPOST_FVS_POTFIRE.ACCDB
     * PREPOST_FVS_COMPUTE.ACCDB
     * PREPOST_FVS_STRCLASS.ACCDB
+* OPCOST
+  * Input/OPCOST_Input_P....accdb (inputs and outputs from OpCost; Optional chipping costs and ideal)
 * processor
   * $scenario/db
     * scenario_results.mdb
       * harvest_costs (per acre costs summarized by stand, package, rx, and rxcycle)
       * tree_vol_val_by_species_diam_groups
+  * db/scenario_processor_rule_definitions.mdb (rules used by processor)
 * core
   * $scenario/db
     * scenario_results.mdb
