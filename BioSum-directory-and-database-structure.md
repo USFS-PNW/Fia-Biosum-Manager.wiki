@@ -16,6 +16,20 @@ BioSum maintains data in the following five directories (the frcs directory is n
     * FVS_tree (volume and biomass values calculated within FIA equations)
   * db
     * PREPOST_FVS_SUMMARY.ACCDB (FVS output)
-    * 
+    * PREPOST_FVS_POTFIRE.ACCDB
+    * PREPOST_FVS_COMPUTE.ACCDB
+    * PREPOST_FVS_STRCLASS.ACCDB
 * processor
+  * <scenario>/db
+    * scenario_results.mdb
+      * harvest_costs (per acre costs summarized by stand, package, rx, and rxcycle)
+      * tree_vol_val_by_species_diam_groups
 * core
+  * <scenario>/db
+    * scenario_results.mdb
+      * product_yields_net_rev_costs_summary_by_rxpackage
+      * product_yields_net_rev_costs_summary_by_rx
+      * stand_costs_revenue_volume_sum_by_rxpackage
+      * stand_costs_revenue_volume_by_rx
+      * tree_vol_val_sum_by_rxpackage
+      * tree_vol_val_sum_by_rx
