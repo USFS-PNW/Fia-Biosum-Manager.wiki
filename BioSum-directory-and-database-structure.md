@@ -16,8 +16,8 @@ BioSum maintains data in the following six directories (the frcs directory is no
     * travel_time
     * PSites
 * fvs
-  * data/<variant>/FVSOUT_....mdb (fvs input and output files are written here)
-  * data/<variant>/BiosumCalc/<variant>_<rx>TREE_CUTLIST.mdb
+  * data\$variant\FVSOUT_....mdb (fvs input and output files are written here)
+  * data\$variant\BiosumCalc\$variant_$rxTREE_CUTLIST.mdb
     * FVS_tree (volume and biomass values calculated within FIA equations)
   * db
     * PREPOST_FVS_SUMMARY.ACCDB (FVS output)
@@ -25,15 +25,15 @@ BioSum maintains data in the following six directories (the frcs directory is no
     * PREPOST_FVS_COMPUTE.ACCDB
     * PREPOST_FVS_STRCLASS.ACCDB
 * OPCOST
-  * Input/OPCOST_Input_P....accdb (inputs and outputs from OpCost; Optional chipping costs and ideal)
+  * Input\OPCOST_Input_P....accdb (inputs and outputs from OpCost; Optional chipping costs and ideal)
 * processor
-  * $scenario/db
+  * $scenario\db
     * scenario_results.mdb
       * harvest_costs (per acre costs summarized by stand, package, rx, and rxcycle)
       * tree_vol_val_by_species_diam_groups
-  * db/scenario_processor_rule_definitions.mdb (rules used by processor, configuration data copied from db\master.mdb)
+  * db\scenario_processor_rule_definitions.mdb (rules used by processor, configuration data copied from db\master.mdb)
 * core
-  * $scenario/db
+  * $scenario\db
     * scenario_results.mdb
       * product_yields_net_rev_costs_summary_by_rxpackage
       * product_yields_net_rev_costs_summary_by_rx
