@@ -10,7 +10,7 @@ BioSum maintains data in the following six directories (the frcs directory is no
   * fvsmaster.mdb
     * rx...(user-specified prescriptions and rxpackages)
     * fvs_output_prepost_seqnum... (pre-post sequence numbers for each cycle)
-  * project.gdb\datasource (lists names and locations of project tables)
+  * project.mdb\datasource (lists names and locations of project tables)
 * gis
   * db/gis_travel_times.mdb
     * travel_time
