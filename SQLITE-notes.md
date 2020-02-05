@@ -33,3 +33,28 @@ using (System.Data.SQLite.SQLiteDataAdapter da = new System.Data.SQLite.SQLiteDa
     int rows = da.Update(dt);
 }
 ```
+4. Link (attach) two SQLITE databases together and query tables from both
+```
+string conFirstDb = @"data source=C:\Docs\fia_biosum\Docs\Reporting\ok_test.db;Version=3;";
+string attachSQL = @"attach 'C:\Docs\fia_biosum\Docs\Reporting\attach.db' as db1";
+string sqlQuery = "select a.biosum_plot_id, b.complete_haul_cost_dpgt from plot as a " +
+                  "inner join db1.haul_costs as b on a.biosum_plot_id = b.biosum_plot_id " +
+                  "where trim(b.materialcd) = 'M'";
+using (SQLiteConnection singleConnectionFor2DBFiles = new SQLiteConnection(conFirstDb))
+{
+    singleConnectionFor2DBFiles.Open();
+    dataMgr.SqlNonQuery(singleConnectionFor2DBFiles, attachSQL);
+    dataMgr.SqlQueryReader(singleConnectionFor2DBFiles, sqlQuery);
+    int rowCount = 0;
+    if (dataMgr.m_DataReader.HasRows == true)
+    {
+        int i = 0;
+        while (dataMgr.m_DataReader.Read())
+        {
+            i++;
+        }
+        rowCount = i;
+    }
+    System.Diagnostics.Debug.WriteLine("number of rows retrieved: " + rowCount);
+}
+```
