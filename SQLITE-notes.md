@@ -1,7 +1,7 @@
 1. ALTER table command doesn't support dropping columns or adding constraints
 
 2. Create database and create table using our MS Access SQL
-```System.Data.SQLite.SQLiteConnection.CreateFile(@"C:\Docs\fia_biosum\Docs\Reporting\attach.db");
+```System.Data.SQLite.SQLiteConnection.CreateFile(@"C:\Docs\fia_biosum\Docs\Reporting\attach.db;Version=3;");
 using (System.Data.SQLite.SQLiteConnection con = new System.Data.SQLite.SQLiteConnection(@"data source=C:\Docs\fia_biosum\Docs\Reporting\attach.db"))
 {
      using (System.Data.SQLite.SQLiteCommand com = new System.Data.SQLite.SQLiteCommand(con))
@@ -25,7 +25,7 @@ using (OleDbDataAdapter da = new OleDbDataAdapter(strSQL, strHaulCosts))
     da.Fill(dt);
 }
 
-string LiteConnStr = @"data source=C:\Docs\fia_biosum\Docs\Reporting\attach.db";
+string LiteConnStr = @"data source=C:\Docs\fia_biosum\Docs\Reporting\attach.db;Version=3;";
 using (System.Data.SQLite.SQLiteDataAdapter da = new System.Data.SQLite.SQLiteDataAdapter(strSQL, LiteConnStr))
 {
     System.Data.SQLite.SQLiteCommandBuilder cb = new System.Data.SQLite.SQLiteCommandBuilder(da);
