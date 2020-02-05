@@ -1,0 +1,1 @@
+1. ALTER table command doesn't support dropping columns or adding constraints
