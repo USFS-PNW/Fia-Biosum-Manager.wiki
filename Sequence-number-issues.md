@@ -1,1 +1,5 @@
 1. It is not possible to append the FVS_COMPUTE table into Biosum.  Furthermore, if it exists in a database you are trying to append, even if you don’t define it as a table with seq nums in the sequential number definition window, the append process fails. In order to append my tables back into Biosum, I needed to rename my FVS_COMPUTE table in each of the FVS output databases. (SL)
+2. There is no default seq number setting for the way that the timing of the default KCP files are set up. (4
+cycles of 10 years each). One needs to enter that manually.
+3. There is no way to delete default tables.  So if you don’t produce POTFIRE for example, you will fail the audit, even if you specify that table is not used in the SEQ NUM settings. (SL)
+4. ADO error related to STRUCTURE and POTFIRE tables. Only able to resolve by changing values to “Not Used”. 
