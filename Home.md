@@ -4,4 +4,4 @@ This is the directory for the FIA BioSum wiki <br>
 [Writing FVS output to BioSum](./Writing-FVS-output-to-BioSum) <br>
 [Biosum directory and database structure](./BioSum-directory-and-database-structure) <br>
 [SQLITE notes](./SQLITE-notes)<br>
-[Sequence numbers] (./Sequence-number-issues)<br>
+[Sequence numbers](./Sequence-number-issues)<br>
