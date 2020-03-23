@@ -5,4 +5,4 @@ cycles of 10 years each). One needs to enter that manually.
 3. There is no way to delete default tables.  So if you don’t produce POTFIRE for example, you will fail the audit, even if you specify that table is not used in the SEQ NUM settings. (SL)
 4. ADO error related to STRUCTURE and POTFIRE tables. Only able to resolve by changing values to “Not Used”.
 5. Enable Base Year processing for all tables except FVS_SUMMARY and FVS_STR_CLASS. Most FFE extensions operate in the same manner as POTFIRE. Consider making this the default. (issue #207)
-6. Need apply sequence numbers to all packages after applying only to specific packages. If you remove all packages and try to save, BioSum crashes. (issue #207)
+6. Need a way to apply sequence numbers to ALL packages after applying only to specific packages. If you remove all packages and try to save, BioSum crashes. (issue #207)
