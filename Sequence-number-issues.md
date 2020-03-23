@@ -7,3 +7,4 @@ cycles of 10 years each). One needs to enter that manually.
 5. Enable Base Year processing for all tables except FVS_SUMMARY and FVS_STR_CLASS. Most FFE extensions operate in the same manner as POTFIRE. Consider making this the default. (issue #207)
 6. Need a way to apply sequence numbers to ALL packages after applying only to specific packages. If you remove all packages and try to save, BioSum crashes. (issue #207)
 7. Allow editing Sequence number definitions with Assignments window open (issue #32)
+8. Cancel function does not really cancel. This button should restore the original values on the screen. Currently you have to close the screen and go back in to get the original values back.
