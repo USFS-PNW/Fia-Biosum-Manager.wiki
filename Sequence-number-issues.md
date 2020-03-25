@@ -9,5 +9,6 @@
 9. Allow editing Sequence number definitions with Assignments window open (issue #32)
 10. Cancel function does not really cancel. This button should restore the original values on the screen. Currently you have to close the screen and go back in to get the original values back.
 11. The interface to 'Add Custom' allows me to add a table to the list that is already on the list. Need to either exclude tables from the pick list or validate when you try to add twice.
+12. How is the list of tables for custom sequence number assignments compiled? Would be nice to have in alphabetical order.
 12. Should tree-level tables be on the list? 
 
