@@ -8,3 +8,6 @@
 8. Need a way to apply sequence numbers to ALL packages after applying only to specific packages. If you remove all packages and try to save, BioSum crashes. (issue #207)
 9. Allow editing Sequence number definitions with Assignments window open (issue #32)
 10. Cancel function does not really cancel. This button should restore the original values on the screen. Currently you have to close the screen and go back in to get the original values back.
+11. The interface to 'Add Custom' allows me to add a table to the list that is already on the list. Need to either exclude tables from the pick list or validate when you try to add twice.
+12. Should tree-level tables be on the list? 
+
