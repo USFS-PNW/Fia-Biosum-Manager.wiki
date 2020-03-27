@@ -2,7 +2,7 @@
 3. Allow the analyst to identify/assign the desired "default" seq number pattern. Currently this is fixed to fvs_summary.
 4. Revisit the list of default tables. Jeremy suggests FVS_SUMMARY should be the only required table. 
 5. Revisit validation under 'Step 3- in FVS Out'. Currently checks for base year FVS output if base year checkbox is selected for FVS_POTFIRE. This needs to be expanded to any tables that are using base year. 
-6. ADO error related to STRUCTURE and POTFIRE tables. Only able to resolve by changing values to “Not Used”. (SL)
+6. ADO error related to STRUCTURE and POTFIRE tables. Only able to resolve by changing values to “Not Used”. (SL). Unable to replicate, e-mail to SL
 7. Enable Base Year processing for all tables except FVS_SUMMARY and FVS_STR_CLASS. Most FFE extensions operate in the same manner as POTFIRE. Consider making this the default. (issue #207)
 8. Need a way to apply sequence numbers to ALL packages after applying only to specific packages. If you remove all packages and try to save, BioSum crashes. (issue #207)
 9. Allow editing Sequence number definitions with Assignments window open (issue #32)
