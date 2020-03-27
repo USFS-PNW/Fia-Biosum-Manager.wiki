@@ -1,4 +1,3 @@
-1. It is not possible to append the FVS_COMPUTE table into Biosum.  Furthermore, if it exists in a database you are trying to append, even if you don’t define it as a table with seq nums in the sequential number definition window, the append process fails. In order to append my tables back into Biosum, I needed to rename my FVS_COMPUTE table in each of the FVS output databases. (SL)
 2. Define 3 or 4 commonly used sequence number patterns. There is no default seq number setting for the way that the timing of our default KCP files are set up. (4 cycles of 10 years each). One needs to enter that manually. Need a way to easily identify these patterns through the interface. Option 1 or 2 doesn't provide enough information. Maybe a description box?
 3. Allow the analyst to identify/assign the desired "default" seq number pattern. Currently this is fixed to fvs_summary.
 4. Revisit the list of default tables. Jeremy suggests FVS_SUMMARY should be the only required table. 
