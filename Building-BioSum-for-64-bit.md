@@ -1,1 +1,7 @@
-build
+As of July 2020, the standard USFS computer image includes the 64-bit edition of MS Office 2016. BioSum has required the 32-bit version MS Access to be installed. 32 and 64 bit versions of MS Access cannot exist on the same computer. Visual Studio 2017 provides support for building an application for either a 32 or 64-bit environment. This works even if the Development computer is running the 32-bit version of MS Office.
+
+To accommodate builds for both platforms, the Build section of the Properties for each project was updated to have configurations for x86 and x64 bit. The Setup project controls which platform the build is for. The Configuration Manager in the Setup project can toggle between building for x86 and x64. In addition to setting the Configuration Manager correctly, the Target Platform in the Setup project properties should be set to either x86 or x64.
+
+We are used starting to use SQLite within the BioSum application. SQLite works differently than Access because we deploy the SQLite runtime (SQLiteInterop.dll) with the BioSum .msi. This .dll has different versions for x86 and x64. In the Setup project we deploy the correct .dll in folders named x86 and x64 respectively. The SQLite libraries are able to locate the correct .dll for the platform at runtime.
+
+BioSum still requires the MS Access runtime for the DAO libraries. The test computer was running MS Access 2019 Click2Run. The Access 365 runtime did not work. The Access 2016 runtime would not install due to a conflict with the Click2Run version. The 64-bit MS Access 2013 installed without issues and allowed BioSum to run.
