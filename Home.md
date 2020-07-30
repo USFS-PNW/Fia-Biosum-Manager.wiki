@@ -5,4 +5,4 @@ This is the directory for the FIA BioSum wiki <br>
 [Biosum directory and database structure](./BioSum-directory-and-database-structure) <br>
 [SQLITE notes](./SQLITE-notes)<br>
 [Sequence numbers](./Sequence-number-issues)<br>
-Building BioSum for 64-bit<br>
+[Building BioSum for 64-bit](./Building-BioSum-for-64-bit)<br>
