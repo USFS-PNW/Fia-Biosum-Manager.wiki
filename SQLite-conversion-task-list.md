@@ -12,7 +12,8 @@
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
 2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.
-3. project table. Used when project is created.
+3. project table. Used when project is created. This appears to be isolated but needs further investigation
+4. user_config table. Appears to manage the personal directory. Discrete task
 
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
