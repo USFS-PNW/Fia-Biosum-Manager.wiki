@@ -11,7 +11,8 @@
 
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
-2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved. Will we still need the 'FIADB FVS Variant' table?
+2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.
+3. project table. Used when project is created.
 
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
@@ -21,5 +22,8 @@
 2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
 3. fiadb_fvs_variant table. This might go away if we get the information from plotgeom
 4. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
+
+### Personal project links and notes
+1. personal_project_links_and_notes.mdb. Stored in a folder at project root under a folder named project creator's Windows user name
 
 
