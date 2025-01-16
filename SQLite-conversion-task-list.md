@@ -1,6 +1,15 @@
 ### master.db
-1. Write conversion routines for tables in this database so we have a SQLite version to use for updating downstream processes (cond, plot, sitetree, tree)
-2. POP tables don't need to be migrated. master.mdb is used as a temp database to manage the tables when plots are loaded. Move this to a temp SQLite database.
+1. Write conversion routines for tables in this database so we have a SQLite version to use for updating downstream processes (cond, plot, sitetree, tree). Rename plot.fvsloccode to plot.fvs_loc_cd? Add RDDISTCD to plot?
+2. POP tables don't need to be migrated
 3. Does biosum_pop_stratum_adjustment_factors need to be converted? I think this is a worktable for calculating condprop when plots are loaded. Can be recreated when plots load
-4. Add new FIADB table (PLOTGEOM) to this database.  
+4. Add new FIADB table (PLOTGEOM) to this database?
+
+### Plot Data button
+1. All BioSum tables moving to SQLite (cond, plot, sitetree, tree)
+2. master.mdb is used as a temp database to manage the POP tables when plots are loaded. Move this to a temp SQLite database.
+
+### project.db
+1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
+2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.
+
 
