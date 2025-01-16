@@ -16,4 +16,8 @@
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 
+### biosum_ref.db
+1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
+2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
+
 
