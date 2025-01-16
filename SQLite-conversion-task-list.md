@@ -19,5 +19,7 @@
 ### biosum_ref.db
 1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
 2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
+3. fiadb_fvs_variant table. This might go away if we get the information from plotgeom
+4. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
 
 
