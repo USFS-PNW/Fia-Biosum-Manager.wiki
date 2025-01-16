@@ -11,7 +11,7 @@
 
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
-2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.
+2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved. Will we still need the 'FIADB FVS Variant' table?
 
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
