@@ -7,9 +7,13 @@
 ### Plot Data button
 1. All BioSum tables moving to SQLite (cond, plot, sitetree, tree)
 2. master.mdb is used as a temp database to manage the POP tables when plots are loaded. Move this to a temp SQLite database.
+3. issue #329: Set tree.spcd to 998 'other hardwood' if it is 4 digits long
 
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
 2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.
+
+### ref_master.db
+1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 
 
