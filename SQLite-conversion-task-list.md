@@ -39,4 +39,9 @@
 3. fiadb_fvs_variant table. This might go away if we get the information from plotgeom
 4. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
 
+### treesample.db
+1. db\treesample.accdb lives in the application install directory. Convert to SQLite
+2. Used by Tree Troubleshooter
+2. Start distributing with BioSum application. Stop distributing db\treesample.accdb
+
 
