@@ -15,6 +15,10 @@
 3. project table. Used when project is created. This appears to be isolated but needs further investigation
 4. user_config table. Appears to manage the personal directory. Discrete task
 
+### personal_project_links_and_notes.db
+1. Distributed with the application from the db folder
+2. Contains tables: links_category, links_repository, notes
+
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 
