@@ -16,19 +16,27 @@
 4. user_config table. Appears to manage the personal directory. Discrete task
 
 ### personal_project_links_and_notes.db
-1. Distributed with the application from the db folder
+1. Distributed with the application from the db folder; Replace personal_project_links_and_notes.mdb
 2. Contains tables: links_category, links_repository, notes
+3. Stored in a folder at project root under a folder named project creator's Windows user name
+4. Backs uc_project_document_links.cs
+5. Do these need to be migrated with version_control?
+
+### shared_project_links_and_notes.db
+1. Distributed with the application from the db folder; Replace shared_project_links_and_notes.mdb
+2. Contains tables: links_category, links_repository, notes
+3. Stored at a selected location
+4. Backs uc_project_document_links.cs
+5. Do these need to be migrated with version_control?
 
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
+2. Start distributing with BioSum application. Stop distributing ref_master.accdb
 
 ### biosum_ref.db
 1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
 2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
 3. fiadb_fvs_variant table. This might go away if we get the information from plotgeom
 4. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
-
-### Personal project links and notes
-1. personal_project_links_and_notes.mdb. Stored in a folder at project root under a folder named project creator's Windows user name
 
 
