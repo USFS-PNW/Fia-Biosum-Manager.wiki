@@ -19,14 +19,14 @@
 1. Distributed with the application from the db folder; Replace personal_project_links_and_notes.mdb
 2. Contains tables: links_category, links_repository, notes
 3. Stored in a folder at project root under a folder named project creator's Windows user name
-4. Backs uc_project_document_links.cs
+4. Backs uc_project_document_links.cs, uc_project_notes.cs
 5. Do these need to be migrated with version_control?
 
 ### shared_project_links_and_notes.db
 1. Distributed with the application from the db folder; Replace shared_project_links_and_notes.mdb
 2. Contains tables: links_category, links_repository, notes
 3. Stored at a selected location
-4. Backs uc_project_document_links.cs
+4. Backs uc_project_document_links.cs, uc_project_notes.cs
 5. Do these need to be migrated with version_control?
 
 ### ref_master.db
