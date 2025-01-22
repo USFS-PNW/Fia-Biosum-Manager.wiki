@@ -3,6 +3,7 @@
 2. POP tables don't need to be migrated
 3. Does biosum_pop_stratum_adjustment_factors need to be converted? I think this is a worktable for calculating condprop when plots are loaded. Can be recreated when plots load
 4. Add new FIADB table (PLOTGEOM) to this database?
+5. Convert Datasource.getVariants() when plot table in SQLite
 
 ### Plot Data button
 1. All BioSum tables moving to SQLite (cond, plot, sitetree, tree)
@@ -50,5 +51,9 @@
 1. Convert CreateMDBAndTableDataSourceLinks() to SQLite. Create a db file in the users temporary dir and attach each of the data source tables with an alias. What is the best way to manage the aliases?
 2. CreateScenarioRuleDefinitionTableLinks() and variations. This should no longer be needed because all the definitions are in the same database. Replace with an attach statement to the rule definitions database
 3. populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when all datasource tables are converted
+4. InsertDatasourceRecord(). Convert to SQLite
+5. SetPrimaryIndexesAndAutoNumbers(). Delete all versions. Also will need to remove some calling references
+6. UpdateDataSourcePath(). Convert to SQLite
+7. ValidateDataSources(). Remove all MS Access references
 
 
