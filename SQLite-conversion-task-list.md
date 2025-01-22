@@ -44,6 +44,11 @@
 ### treesample.db
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite
 2. Used by Tree Troubleshooter
-2. Start distributing with BioSum application. Stop distributing db\treesample.accdb
+3. Start distributing with BioSum application. Stop distributing db\treesample.accdb
+
+### datasource.cs
+1. Convert CreateMDBAndTableDataSourceLinks() to SQLite. Create a db file in the users temporary dir and attach each of the data source tables with an alias. What is the best way to manage the aliases?
+2. CreateScenarioRuleDefinitionTableLinks() and variations. This should no longer be needed because all the definitions are in the same database. Replace with an attach statement to the rule definitions database
+3. populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when all datasource tables are converted
 
 
