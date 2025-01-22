@@ -35,7 +35,7 @@
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 2. Start distributing with BioSum application. Stop distributing ref_master.accdb
-3. issue #318: New road_dist_ft table. Values supplied by Jeremy. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD
+3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. Distribute table by copying from application install\db directory. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD
 
 ### biosum_ref.db
 1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
