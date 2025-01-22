@@ -3,6 +3,7 @@
 2. POP tables don't need to be migrated
 3. Does biosum_pop_stratum_adjustment_factors need to be converted? I think this is a worktable for calculating condprop when plots are loaded. Can be recreated when plots load
 4. issue #318: Rename plot.fvsloccode to plot.fvs_loc_cd. Add RDDISTCD to plot. Set plot.gis_yard_dist_ft based on plotgeom.RDDISTCD.
+4. Remove 'Plot FVS Variants' when issue #318 is complete
 5. Convert Datasource.getVariants() when plot table in SQLite
 
 ### Plot Data button
@@ -39,9 +40,8 @@
 ### biosum_ref.db
 1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
 2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
-3. fiadb_fvs_variant table. This might go away if we get the information from plotgeom
-4. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
-5. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
+3. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
+4. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
 ### treesample.db
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory
