@@ -1,14 +1,15 @@
 ### master.db
-1. Write conversion routines for tables in this database so we have a SQLite version to use for updating downstream processes (cond, plot, sitetree, tree). Rename plot.fvsloccode to plot.fvs_loc_cd? Add RDDISTCD to plot?
+1. Write conversion routines for tables in this database so we have a SQLite version to use for updating downstream processes (cond, plot, sitetree, tree). 
 2. POP tables don't need to be migrated
 3. Does biosum_pop_stratum_adjustment_factors need to be converted? I think this is a worktable for calculating condprop when plots are loaded. Can be recreated when plots load
-4. Add new FIADB table (PLOTGEOM) to this database?
+4. issue #318: Rename plot.fvsloccode to plot.fvs_loc_cd. Add RDDISTCD to plot. Set plot.gis_yard_dist_ft based on plotgeom.RDDISTCD.
 5. Convert Datasource.getVariants() when plot table in SQLite
 
 ### Plot Data button
 1. All BioSum tables moving to SQLite (cond, plot, sitetree, tree)
 2. master.mdb is used as a temp database to manage the POP tables when plots are loaded. Move this to a temp SQLite database.
 3. issue #329: Set tree.spcd to 998 'other hardwood' if it is 4 digits long
+4. issue #375: Start logging the settings used when loading plots to a database table and text file
 
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
@@ -33,7 +34,7 @@
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 2. Start distributing with BioSum application. Stop distributing ref_master.accdb
-
+3. issue #318: New road_dist_ft table. Values supplied by Jeremy. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD
 
 ### biosum_ref.db
 1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
@@ -43,7 +44,7 @@
 5. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
 ### treesample.db
-1. db\treesample.accdb lives in the application install directory. Convert to SQLite
+1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory
 2. Used by Tree Troubleshooter
 3. Start distributing with BioSum application. Stop distributing db\treesample.accdb
 
@@ -55,5 +56,10 @@
 5. SetPrimaryIndexesAndAutoNumbers(). Delete all versions. Also will need to remove some calling references
 6. UpdateDataSourcePath(). Convert to SQLite
 7. ValidateDataSources(). Remove all MS Access references
+
+### uc_datasource.cs
+1. Convert to SQLite. Display properties of SQLite table
+2. Keep the 'Get An SQLite Db File and Table' button
+3. Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'
 
 
