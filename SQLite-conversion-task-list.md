@@ -33,11 +33,13 @@
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 2. Start distributing with BioSum application. Stop distributing ref_master.accdb
 
+
 ### biosum_ref.db
 1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
 2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
 3. fiadb_fvs_variant table. This might go away if we get the information from plotgeom
 4. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
+5. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
 ### treesample.db
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite
