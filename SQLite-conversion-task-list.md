@@ -62,4 +62,10 @@
 2. Keep the 'Get An SQLite Db File and Table' button
 3. Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'
 
+### Tree Species screen
+1. Depends on master.db, FIA_TREE_SPECIES_REF table conversions
+2. Update loadvalues()
+3. Update audit()
+4. Update edit functions
+
 
