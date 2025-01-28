@@ -43,10 +43,11 @@
 3. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
 4. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
-### treesample.db
+### Tree Troubleshoter
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory
 2. Used by Tree Troubleshooter
 3. Start distributing with BioSum application. Stop distributing db\treesample.accdb
+4. Revisit updating FVSCreatedTrees balive=fvs_summary.BA (BuildInputTableForVolumeCalculation_Step2a). It's currently being skipped because the FVS Out tables moved
 
 ### datasource.cs
 1. Convert CreateMDBAndTableDataSourceLinks() to SQLite. Create a db file in the users temporary dir and attach each of the data source tables with an alias. What is the best way to manage the aliases?
@@ -69,5 +70,7 @@
 4. Update audit()
 5. Update edit functions
 6. issue #381: Fix queries in btnView_Click() method. The FVS variant is no longer in the fvs_tree_id. Need another way to pass the fvs_variant.
+
+###
 
 
