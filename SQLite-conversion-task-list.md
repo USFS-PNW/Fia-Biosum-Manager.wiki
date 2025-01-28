@@ -62,10 +62,12 @@
 2. Keep the 'Get An SQLite Db File and Table' button
 3. Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'
 
-### Tree Species screen
-1. Depends on master.db, FIA_TREE_SPECIES_REF table conversions
-2. Update loadvalues()
-3. Update audit()
-4. Update edit functions
+### Tree Species audit screens
+1. uc_processor_tree_spc.cs, uc_processor_tree_spc_edit.cs (form shared by FVS and Processor) 
+2. Depends on master.db, FIA_TREE_SPECIES_REF table conversions
+3. Update loadvalues()
+4. Update audit()
+5. Update edit functions
+6. issue #381: Fix queries in btnView_Click() method. The FVS variant is no longer in the fvs_tree_id. Need another way to pass the fvs_variant.
 
 
