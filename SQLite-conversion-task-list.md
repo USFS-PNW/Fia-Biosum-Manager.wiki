@@ -77,7 +77,7 @@
 
 ### FVS Output
 1. Update loadvalues(). Depends on master.db
-2. Pre-processing audit
+2. Pre-processing audit. Update Validate_FVSTreeId() (depends on master.db)
 3. Append FVS Out
 4. Post-processing audit
 5. Create FVSOUt_Biosum.db
