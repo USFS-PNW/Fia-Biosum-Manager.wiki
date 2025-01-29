@@ -80,6 +80,11 @@
 2. Pre-processing audit. Update Validate_FVSTreeId() (depends on master.db)
 3. Append FVS Out. Numerous references to tables in master.db. Also uses FIA_TREE_SPECIES_REF, tree_species
 4. Post-processing audit. Numerous references to tables in master.db and lots of complex queries
-6. Write FVS_InForest. Dependencies on master.db tables for compiling information to send to FCS. Updates will be similar to generating the Cut_List table in Append FVS Out.
+5. Write FVS_InForest Table. Dependencies on master.db tables for compiling information to send to FCS. Updates will be similar to generating the Cut_List table in Append FVS Out.
+
+*** Processor
+1. Tree Species Groups: Dependencies on tree_species table and master.tree
+2. Additional Harvest Costs: Dependency on cond table
+3. Run Processor: loadValues() dependency on plot table, processor module queries tables in master.db
 
 
