@@ -76,6 +76,11 @@
 2. Update FVSIn.db creation process (includes siteIndex). Depends on master.db
 
 ### FVS Output
-
+1. Update loadvalues(). Depends on master.db
+2. Pre-processing audit
+3. Append FVS Out
+4. Post-processing audit
+5. Create FVSOUt_Biosum.db
+6. Write FVS_InForest
 
 
