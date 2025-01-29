@@ -71,6 +71,11 @@
 5. Update edit functions
 6. issue #381: Fix queries in btnView_Click() method. The FVS variant is no longer in the fvs_tree_id. Need another way to pass the fvs_variant.
 
-###
+### FVS Input
+1. Update loadvalues(). Depends on master.db
+2. Update FVSIn.db creation process (includes siteIndex). Depends on master.db
+
+### FVS Output
+
 
 
