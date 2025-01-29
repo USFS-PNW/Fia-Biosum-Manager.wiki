@@ -43,7 +43,7 @@
 3. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
 4. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
-### Tree Troubleshoter
+### Tree Troubleshooter
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory
 2. Used by Tree Troubleshooter
 3. Start distributing with BioSum application. Stop distributing db\treesample.accdb
@@ -78,9 +78,8 @@
 ### FVS Output
 1. Update loadvalues(). Depends on master.db
 2. Pre-processing audit. Update Validate_FVSTreeId() (depends on master.db)
-3. Append FVS Out
-4. Post-processing audit
-5. Create FVSOUt_Biosum.db
-6. Write FVS_InForest
+3. Append FVS Out. Numerous references to tables in master.db. Also uses FIA_TREE_SPECIES_REF, tree_species
+4. Post-processing audit. Numerous references to tables in master.db and lots of complex queries
+6. Write FVS_InForest. Dependencies on master.db tables for compiling information to send to FCS. Updates will be similar to generating the Cut_List table in Append FVS Out.
 
 
