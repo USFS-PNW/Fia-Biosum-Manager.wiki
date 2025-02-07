@@ -87,4 +87,6 @@
 2. Additional Harvest Costs: Dependency on cond table
 3. Run Processor: loadValues() dependency on plot table, processor module queries tables in master.db
 
-
+### Optimizer
+1. User-Defined Plot and Cond filters: dependency on plot and cond tables
+2. Run Optimizer: determining valid, effective, and optimizer scenarios dependency on plot and cond tables
