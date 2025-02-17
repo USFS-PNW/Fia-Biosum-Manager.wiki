@@ -70,6 +70,7 @@
 4. Update audit()
 5. Update edit functions
 6. issue #381: Fix queries in btnView_Click() method. The FVS variant is no longer in the fvs_tree_id. Need another way to pass the fvs_variant. See Jeremy's detailed comments on issue #381. Particularly related to the Processor version of this audit.
+7. Track down why records show up on the grid even if they are in the tree_species table. No checkboxes. False positives. Taylor's Klamath project is a good example of this.
 
 ### FVS Input
 1. Update loadvalues(). Depends on master.db
