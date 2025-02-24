@@ -11,6 +11,7 @@
 2. master.mdb is used as a temp database to manage the POP tables when plots are loaded. Move this to a temp SQLite database.
 3. issue #329: Set tree.spcd to 998 'other hardwood' if it is 4 digits long
 4. issue #375: Start logging the settings used when loading plots to a database table and text file
+5. issue #318: Add plotgeom table to initial Plot Data screen
 
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
