@@ -92,3 +92,4 @@
 ### Optimizer
 1. User-Defined Plot and Cond filters: dependency on plot and cond tables
 2. Run Optimizer: determining valid, effective, and optimizer scenarios dependency on plot and cond tables
+3. issue #385: Add validation for missing tiebreaker values
