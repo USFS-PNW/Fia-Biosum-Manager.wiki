@@ -1,7 +1,7 @@
 ### master.db
 1. Write conversion routines for tables in this database so we have a SQLite version to use for updating downstream processes (cond, plot, sitetree, tree). 
 2. POP tables don't need to be migrated
-3. Does biosum_pop_stratum_adjustment_factors need to be converted? I think this is a worktable for calculating condprop when plots are loaded. Can be recreated when plots load
+3. Biosum_pop_stratum_adjustment_factors does not need to be converted for existing projects. It is a worktable for calculating condprop when plots are loaded. It will persist for projects created in v5.12.0 or later.
 4. issue #318: Rename plot.fvsloccode to plot.fvs_loc_cd. Add RDDISTCD to plot. Set plot.gis_yard_dist_ft based on plotgeom.RDDISTCD.
 4. Remove 'Plot FVS Variants' when issue #318 is complete
 5. Convert Datasource.getVariants() when plot table in SQLite
