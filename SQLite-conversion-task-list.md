@@ -3,15 +3,15 @@
 2. POP tables don't need to be migrated --DONE
 3. Biosum_pop_stratum_adjustment_factors does not need to be converted for existing projects. It is a worktable for calculating condprop when plots are loaded. It will persist for projects created in v5.12.0 or later. --DONE
 4. issue #318: Rename plot.fvsloccode to plot.fvs_loc_cd. Add RDDISTCD to plot. Set plot.gis_yard_dist_ft based on plotgeom.RDDISTCD. --DONE
-4. Remove 'Plot FVS Variants' when issue #318 is complete
-5. Convert Datasource.getVariants() when plot table in SQLite
+4. Remove 'Plot FVS Variants' when issue #318 is complete --DONE
+5. Convert Datasource.getVariants() when plot table in SQLite -- DONE
 
 ### Plot Data button
-1. All BioSum tables moving to SQLite (cond, plot, sitetree, tree)
+1. All BioSum tables moving to SQLite (cond, plot, sitetree, tree) --DONE
 2. master.mdb is used as a temp database to manage the POP tables when plots are loaded. Move this to a temp SQLite database. --DONE
 3. issue #329: Set tree.spcd to 998 'other hardwood' if it is 4 digits long --DONE
 4. issue #375: Start logging the settings used when loading plots to a database table and text file --DONE
-5. issue #318: Add plotgeom table to initial Plot Data screen
+5. issue #318: Add plotgeom table to initial Plot Data screen --DONE
 
 ### project.db
 1. contacts table. Has a screen associated with it. Should we migrate this? It is a discrete task
@@ -36,19 +36,19 @@
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
 2. Start distributing with BioSum application. Stop distributing ref_master.accdb
-3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. Distribute table by copying from application install\db directory. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD
+3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. Distribute table by copying from application install\db directory. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD --DONE
 
 ### biosum_ref.db
-1. fvs_tree_species table. Multiple dependencies including Plot Data, FVSIn, FVSOut, and Processor
-2. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
-3. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table.
-4. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
+1. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
+2. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table. -- DONE
+3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
 ### Tree Troubleshooter
-1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory
-2. Used by Tree Troubleshooter
+1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory --DONE
+2. Used by Tree Troubleshooter --DONE
 3. Start distributing with BioSum application. Stop distributing db\treesample.accdb
-4. Revisit updating FVSCreatedTrees balive=fvs_summary.BA (BuildInputTableForVolumeCalculation_Step2a). It's currently being skipped because the FVS Out tables moved
+4. Revisit updating FVSCreatedTrees balive=fvs_summary.BA (BuildInputTableForVolumeCalculation_Step2a). It's currently being skipped because the FVS Out tables moved --DONE (Pulling from FVS_PRE_SUMMARY table)
+5. issue #409: Update treesample table to calculate volumes and biomasses from FIA-TVBC calculator
 
 ### datasource.cs
 1. Convert CreateMDBAndTableDataSourceLinks() to SQLite. Create a db file in the users temporary dir and attach each of the data source tables with an alias. What is the best way to manage the aliases?
