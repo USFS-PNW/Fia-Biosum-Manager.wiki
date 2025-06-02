@@ -70,18 +70,18 @@
 3. Update audit() --DONE
 4. Update edit functions --DONE
 5. issue #381: Fix queries in btnView_Click() method. See Jeremy's detailed comments on issue #381. Particularly related to the Processor version of this audit. --DONE
-6. Track down why records show up on the grid even if they are in the tree_species table. No checkboxes. False positives. Taylor's Klamath project is a good example of this. 
+6. Track down why records show up on the grid even if they are in the tree_species table. No checkboxes. False positives. Taylor's Klamath project is a good example of this. N/A with tree species changes
 
 ### FVS Input
 1. Update loadvalues(). Depends on master.db --DONE
 2. Update FVSIn.db creation process (includes siteIndex). Depends on master.db
 
 ### FVS Output
-1. Update loadvalues(). Depends on master.db
-2. Pre-processing audit. Update Validate_FVSTreeId() (depends on master.db)
-3. Append FVS Out. Numerous references to tables in master.db. Also uses FIA_TREE_SPECIES_REF, tree_species
-4. Post-processing audit. Numerous references to tables in master.db and lots of complex queries
-5. Write FVS_InForest Table. Dependencies on master.db tables for compiling information to send to FCS. Updates will be similar to generating the Cut_List table in Append FVS Out.
+1. Update loadvalues(). Depends on master.db --DONE
+2. Pre-processing audit. Update Validate_FVSTreeId() (depends on master.db) --DONE
+3. Append FVS Out. Numerous references to tables in master.db. Also uses FIA_TREE_SPECIES_REF --DONE
+4. Post-processing audit. Numerous references to tables in master.db and lots of complex queries --DONE
+5. Write FVS_InForest Table. Dependencies on master.db tables for compiling information to send to FCS. Updates will be similar to generating the Cut_List table in Append FVS Out. --DONE
 
 ### Processor
 1. Tree Species Groups: Dependencies on tree_species table and master.tree
