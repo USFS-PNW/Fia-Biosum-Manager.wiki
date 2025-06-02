@@ -65,16 +65,15 @@
 3. Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'
 
 ### Tree Species audit screens
-1. uc_processor_tree_spc.cs, uc_processor_tree_spc_edit.cs (form shared by FVS and Processor) 
-2. Depends on master.db, FIA_TREE_SPECIES_REF table conversions
-3. Update loadvalues()
-4. Update audit()
-5. Update edit functions
-6. issue #381: Fix queries in btnView_Click() method. The FVS variant is no longer in the fvs_tree_id. Need another way to pass the fvs_variant. See Jeremy's detailed comments on issue #381. Particularly related to the Processor version of this audit.
-7. Track down why records show up on the grid even if they are in the tree_species table. No checkboxes. False positives. Taylor's Klamath project is a good example of this.
+1. uc_processor_tree_spc.cs, uc_processor_tree_spc_edit.cs (form shared by FVS and Processor) --DONE
+2. Update loadvalues() --DONE
+3. Update audit() --DONE
+4. Update edit functions --DONE
+5. issue #381: Fix queries in btnView_Click() method. See Jeremy's detailed comments on issue #381. Particularly related to the Processor version of this audit. --DONE
+6. Track down why records show up on the grid even if they are in the tree_species table. No checkboxes. False positives. Taylor's Klamath project is a good example of this. 
 
 ### FVS Input
-1. Update loadvalues(). Depends on master.db
+1. Update loadvalues(). Depends on master.db --DONE
 2. Update FVSIn.db creation process (includes siteIndex). Depends on master.db
 
 ### FVS Output
