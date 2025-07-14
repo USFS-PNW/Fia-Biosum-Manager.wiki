@@ -41,7 +41,7 @@
 ### biosum_ref.db
 1. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
 2. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table. -- DONE
-3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
+3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db -- DONE and eliminate the utils.mdb
 
 ### Tree Troubleshooter
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory --DONE
@@ -51,7 +51,7 @@
 5. issue #409: Update treesample table to calculate volumes and biomasses from FIA-TVBC calculator
 
 ### datasource.cs
-1. Convert CreateMDBAndTableDataSourceLinks() to SQLite. Create a db file in the users temporary dir and attach each of the data source tables with an alias. What is the best way to manage the aliases?
+1. Convert CreateMDBAndTableDataSourceLinks() to SQLite. Create a db file in the users temporary dir and attach each of the data source tables with an alias. Drue and I decided not to do this. We'd rather manage the table links for each database connection.
 2. CreateScenarioRuleDefinitionTableLinks() and variations. This should no longer be needed because all the definitions are in the same database. Replace with an attach statement to the rule definitions database
 3. populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when all datasource tables are converted
 4. InsertDatasourceRecord(). Convert to SQLite
