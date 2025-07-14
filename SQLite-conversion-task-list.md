@@ -34,14 +34,14 @@
 5. Do these need to be migrated with version_control?
 
 ### ref_master.db
-1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor
-2. Start distributing with BioSum application. Stop distributing ref_master.accdb
-3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. Distribute table by copying from application install\db directory. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD --DONE
+1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor. This table was replaced with fia_tree_species_ref and no longer exists. -- DONE
+2. Start distributing with BioSum application. -- DONE Stop distributing ref_master.accdb
+3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. Distribute table by copying from application install\db directory. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD. Update version_control?
 
 ### biosum_ref.db
 1. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
 2. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table. -- DONE
-3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
+3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db and eliminate the utils.mdb
 
 ### Tree Troubleshooter
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory --DONE
