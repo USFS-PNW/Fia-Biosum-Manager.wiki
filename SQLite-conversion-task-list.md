@@ -84,11 +84,11 @@
 5. Write FVS_InForest Table. Dependencies on master.db tables for compiling information to send to FCS. Updates will be similar to generating the Cut_List table in Append FVS Out. --DONE
 
 ### Processor
-1. Tree Species Groups: Dependencies on tree_species table and master.tree
-2. Additional Harvest Costs: Dependency on cond table
-3. Run Processor: loadValues() dependency on plot table, processor module queries tables in master.db
+1. Tree Species Groups: Dependencies on tree_species table and master.tree --DONE
+2. Additional Harvest Costs: Dependency on cond table --DONE
+3. Run Processor: loadValues() dependency on plot table, processor module queries tables in master.db --DONE
 
 ### Optimizer
 1. User-Defined Plot and Cond filters: dependency on plot and cond tables
-2. Run Optimizer: determining valid, effective, and optimizer scenarios dependency on plot and cond tables
-3. issue #385: Add validation for missing tiebreaker values
+2. Run Optimizer: determining valid, effective, and optimizer scenarios dependency on plot and cond tables --DONE
+3. issue #385: Add validation for missing tiebreaker values --DONE
