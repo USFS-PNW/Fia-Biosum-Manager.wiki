@@ -36,7 +36,7 @@
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor. This table was replaced with fia_tree_species_ref and no longer exists. -- DONE
 2. Start distributing with BioSum application. -- DONE Stop distributing ref_master.accdb
-3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. Distribute table by copying from application install\db directory. Sets the plot.gis_yard_dist_ft based on plotgeom.RDDISTCD. Update version_control?
+3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. This is the only table in ref_master.db. Distribute table by copying from application install\db directory. --DONE
 
 ### biosum_ref.db
 1. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor
