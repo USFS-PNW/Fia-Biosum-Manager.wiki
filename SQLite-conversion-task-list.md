@@ -53,10 +53,10 @@
 ### datasource.cs
 1. Remove CreateMDBAndTableDataSourceLinks() including references. We'd rather manage the table links for each database connection. -- DONE
 2. CreateScenarioRuleDefinitionTableLinks() and variations. This should no longer be needed because all the definitions are in the same database. -- DONE
-3. populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when all datasource tables are converted
+3. populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when project.mdb is converted
 4. InsertDatasourceRecord(). Convert to SQLite
-5. SetPrimaryIndexesAndAutoNumbers(). Delete all versions. Also will need to remove some calling references
-6. UpdateDataSourcePath(). Convert to SQLite
+5. SetPrimaryIndexesAndAutoNumbers(). Delete all versions. Also will need to remove some calling references -- DONE
+6. UpdateDataSourcePath(). Convert to SQLite when project.mdb is converted.
 7. ValidateDataSources(). Remove all MS Access references
 
 ### uc_datasource.cs
@@ -74,7 +74,7 @@
 
 ### FVS Input
 1. Update loadvalues(). Depends on master.db --DONE
-2. Update FVSIn.db creation process (includes siteIndex). Depends on master.db
+2. Update FVSIn.db creation process (includes siteIndex). Depends on master.db  --DONE
 
 ### FVS Output
 1. Update loadvalues(). Depends on master.db --DONE
@@ -89,6 +89,6 @@
 3. Run Processor: loadValues() dependency on plot table, processor module queries tables in master.db --DONE
 
 ### Optimizer
-1. User-Defined Plot and Cond filters: dependency on plot and cond tables
+1. User-Defined Plot and Cond filters: dependency on plot and cond tables -- DONE
 2. Run Optimizer: determining valid, effective, and optimizer scenarios dependency on plot and cond tables --DONE
 3. issue #385: Add validation for missing tiebreaker values --DONE
