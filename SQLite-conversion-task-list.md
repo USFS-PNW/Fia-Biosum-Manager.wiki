@@ -33,7 +33,7 @@
 
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor. This table was replaced with fia_tree_species_ref and no longer exists. -- DONE
-2. Start distributing with BioSum application. -- DONE Stop distributing ref_master.accdb
+2. Start distributing with BioSum application. -- DONE **Stop distributing ref_master.accdb** (Lesley)
 3. issue #318: New road_class_to_ft_xref table. Initial values supplied by Jeremy. This is the only table in ref_master.db. Distribute table by copying from application install\db directory. --DONE
 
 ### biosum_ref.db
