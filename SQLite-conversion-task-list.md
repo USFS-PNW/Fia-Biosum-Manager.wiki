@@ -58,9 +58,9 @@
 
 ### uc_datasource.cs
 1. Convert to SQLite. Display properties of SQLite table --DONE
+2. Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables' --DONE
 **The following tasks are done for the scenario data source and need to be duplicated for the project data source screen**
-2. **Keep the 'Get An SQLite Db File and Table' button**
-3. **Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'**
+3. **Keep the 'Get An SQLite Db File and Table' button**
 4. **Remove all ado, dao, and oledb references from form**
 
 ### Tree Species audit screens
