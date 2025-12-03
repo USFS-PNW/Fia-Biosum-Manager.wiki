@@ -51,11 +51,10 @@
 ### datasource.cs
 1. Remove CreateMDBAndTableDataSourceLinks() including references. We'd rather manage the table links for each database connection. -- DONE
 2. CreateScenarioRuleDefinitionTableLinks() and variations. This should no longer be needed because all the definitions are in the same database. -- DONE
-3. populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when project.mdb is converted
-4. InsertDatasourceRecord(). Convert to SQLite
-5. SetPrimaryIndexesAndAutoNumbers(). Delete all versions. Also will need to remove some calling references -- DONE
-6. UpdateDataSourcePath(). Convert to SQLite when project.mdb is converted.
-7. ValidateDataSources(). Remove all MS Access references
+3. **populate_datasource_array(). We already have a populate_datasource_array_sqlite(). Make sure it's good and sub it for populate_datasource_array() when project.mdb is converted**
+4. SetPrimaryIndexesAndAutoNumbers(). Delete all versions. Also will need to remove some calling references -- DONE
+5. **UpdateDataSourcePath(). Convert to SQLite when project.mdb is converted.**
+6. **ValidateDataSources(). Remove all MS Access references**
 
 ### uc_datasource.cs
 1. Convert to SQLite. Display properties of SQLite table
