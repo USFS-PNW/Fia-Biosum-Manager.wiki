@@ -39,7 +39,7 @@
 ### biosum_ref.db
 1. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor -- DONE
 2. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table. -- DONE
-3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db. Contacts screen is going away. Remove the states table (when Contacts functionality is gone). Remove references to utils.mdb.
+3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db --DONE. Remove references to utils.mdb--DONE. Contacts screen is going away. **Remove the states table from biosum_ref.db (when Contacts functionality is gone).** 
 
 ### Tree Troubleshooter
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory --DONE
