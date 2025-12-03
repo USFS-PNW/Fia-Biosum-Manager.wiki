@@ -57,9 +57,11 @@
 6. **ValidateDataSources(). Remove all MS Access references**
 
 ### uc_datasource.cs
-1. Convert to SQLite. Display properties of SQLite table
-2. Keep the 'Get An SQLite Db File and Table' button
-3. Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'
+1. Convert to SQLite. Display properties of SQLite table --DONE
+**The following tasks are done for the scenario data source and need to be duplicated for the project data source screen**
+2. **Keep the 'Get An SQLite Db File and Table' button**
+3. **Manage Tables button goes away. Rename 'Manage SQLite Tables' to 'Manage Tables'**
+4. **Remove all ado, dao, and oledb references from form
 
 ### Tree Species audit screens
 1. uc_processor_tree_spc.cs, uc_processor_tree_spc_edit.cs (form shared by FVS and Processor) --DONE
