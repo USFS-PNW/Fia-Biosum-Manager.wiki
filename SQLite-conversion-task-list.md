@@ -69,7 +69,6 @@
 3. Update audit() --DONE
 4. Update edit functions --DONE
 5. issue #381: Fix queries in btnView_Click() method. See Jeremy's detailed comments on issue #381. Particularly related to the Processor version of this audit. --DONE
-6. Track down why records show up on the grid even if they are in the tree_species table. No checkboxes. False positives. Taylor's Klamath project is a good example of this. N/A with tree species changes
 
 ### FVS Input
 1. Update loadvalues(). Depends on master.db --DONE
