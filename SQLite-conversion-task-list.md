@@ -39,14 +39,14 @@
 ### biosum_ref.db
 1. FIA_TREE_SPECIES_REF table. Multiple dependencies including Plot Data, FVSIn, FVSOut,Tree Species audit/edit and Processor -- DONE
 2. TreeMacroPlotBreakPointDia table. Migrate from project-level ref_master.mdb. This is a look-up table so we don't need version_control for each project table. -- DONE
-3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db --DONE. Remove references to utils.mdb--DONE. Contacts screen is going away. **Remove the states table from biosum_ref.db (when Contacts functionality is gone).** 
+3. There is a utils.mdb that lives in the Biosum install directory. It contains a reference table of states that is used to populate a combobox on the contacts screen. Move this table to biosum_ref.db --DONE. Remove references to utils.mdb--DONE. **Contacts screen is going away. Remove the states table from biosum_ref.db (when Contacts functionality is gone).** 
 
 ### Tree Troubleshooter
 1. db\treesample.accdb lives in the application install directory. Convert to SQLite and relocate to AppData directory --DONE
 2. Used by Tree Troubleshooter --DONE
-3. Start distributing with BioSum application. Stop distributing db\treesample.accdb
-4. Revisit updating FVSCreatedTrees balive=fvs_summary.BA (BuildInputTableForVolumeCalculation_Step2a). It's currently being skipped because the FVS Out tables moved --DONE (Pulling from FVS_PRE_SUMMARY table)
-5. issue #409: Update treesample table to calculate volumes and biomasses from FIA-TVBC calculator
+3. Start distributing with BioSum application. Stop distributing db\treesample.accdb --DONE
+4. Revisit updating FVSCreatedTrees balive=fvs_summary.BA (BuildInputTableForVolumeCalculation_Step2a). It's currently being skipped because the FVS Out tables moved (Pulling from FVS_PRE_SUMMARY table) --DONE
+5. **issue #409: Update treesample table to calculate volumes and biomasses from FIA-TVBC calculator** (Lesley)
 
 ### datasource.cs
 1. Remove CreateMDBAndTableDataSourceLinks() including references. We'd rather manage the table links for each database connection. -- DONE
