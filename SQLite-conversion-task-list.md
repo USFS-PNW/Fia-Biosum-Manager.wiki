@@ -19,19 +19,17 @@
 3. **project table. Used when project is created. This appears to be isolated but needs further investigation**
 4. **user_config table. Appears to manage the personal directory. Discrete task**
 
-### personal_project_links_and_notes.db
-1. Distributed with the application from the db folder; Replace personal_project_links_and_notes.mdb
-2. Contains tables: links_category, links_repository, notes
-3. Stored in a folder at project root under a folder named project creator's Windows user name
-4. Backs uc_project_document_links.cs, uc_project_notes.cs
-5. REMOVE FROM UI AND ALL SUPPORTING FORMS
+### personal_project_links_and_notes.mdb
+1. **REMOVE FROM UI AND ALL SUPPORTING FORMS**
+2. **Contains tables: links_category, links_repository, notes**
+3. **Backs uc_project_document_links.cs, uc_project_notes.cs**
+4. **Remove references from project creation logic**
 
-### shared_project_links_and_notes.db
-1. Distributed with the application from the db folder; Replace shared_project_links_and_notes.mdb
-2. Contains tables: links_category, links_repository, notes
-3. Stored at a selected location
-4. Backs uc_project_document_links.cs, uc_project_notes.cs
-5. REMOVE FROM UI AND ALL SUPPORTING FORMS
+### shared_project_links_and_notes.mdb
+1. **REMOVE FROM UI AND ALL SUPPORTING FORMS**
+2. **Contains tables: links_category, links_repository, notes**
+3. **Stored at a selected location**
+4. **Backs uc_project_document_links.cs, uc_project_notes.cs**
 
 ### ref_master.db
 1. tree_species table. Multiple dependencies throughout application including Plot Data, FVSIn, FVSOut, and Processor. This table was replaced with fia_tree_species_ref and no longer exists. -- DONE
