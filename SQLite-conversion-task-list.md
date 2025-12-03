@@ -92,4 +92,4 @@
 3. issue #385: Add validation for missing tiebreaker values --DONE
 
 ### Version control
-1. Clean up as much as possible eliminating functions for old versions and ado, dao references (Lesley)
+1. **Clean up as much as possible eliminating functions for old versions and ado, dao references (Lesley)**
