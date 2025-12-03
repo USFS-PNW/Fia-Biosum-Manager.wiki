@@ -13,7 +13,7 @@
 4. issue #375: Start logging the settings used when loading plots to a database table and text file --DONE
 5. issue #318: Add plotgeom table to initial Plot Data screen --DONE
 
-**### project.db**
+### project.db
 **1. contacts table. Has a screen associated with it. REMOVE FROM UI AND ALL SUPPORTING FORMS**
 **2. datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.**
 **3. project table. Used when project is created. This appears to be isolated but needs further investigation**
