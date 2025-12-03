@@ -90,3 +90,6 @@
 1. User-Defined Plot and Cond filters: dependency on plot and cond tables -- DONE
 2. Run Optimizer: determining valid, effective, and optimizer scenarios dependency on plot and cond tables --DONE
 3. issue #385: Add validation for missing tiebreaker values --DONE
+
+### Version control
+1. Clean up as much as possible eliminating functions for old versions and ado, dao references (Lesley)
