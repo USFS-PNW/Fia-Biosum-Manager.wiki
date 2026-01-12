@@ -18,7 +18,7 @@
 2. **datasource table. Add all of the table_type as constants in DataSource.table_types. Version_control code to update locations for tables that are moving. This will probably be incremental as the tables are moved.**
 3. **project table. Used when project is created. This appears to be isolated but needs further investigation**
 4. **user_config table. Appears to manage the personal directory. Discrete task**
-5. **Scan and Synchronize Project Root Folder tool. Update to use project.db instead of project.mdb. Also needs to look for Processor and Optimizer data sources in SQLite db instead of Access
+5. **Scan and Synchronize Project Root Folder tool. Update to use project.db instead of project.mdb. Also needs to look for Processor and Optimizer data sources in SQLite db instead of Access**
 
 
 ### personal_project_links_and_notes.mdb
